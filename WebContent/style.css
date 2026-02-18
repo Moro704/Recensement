@@ -1,0 +1,252 @@
+@charset "UTF-8";
+
+body{
+	margin: 0;
+	padding: 0;
+	font-family: Tahoma, Arial, sans-serif;
+}
+.contenu {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+/* pour acceuil*/
+.principal {
+    flex: 3;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.info {
+    flex: 1;
+    background: #4f46e5;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.info h3 {
+    margin-top: 0;
+}
+/*pour le titre du projet les partier navigation*/
+header{
+	background:black;
+	display: flex;
+	align-items: center;
+	justify-content:space-between;
+	height: 50px;
+}
+
+header h1{
+	font-size: 30px;
+	color:   orange;
+}
+
+nav ul{
+	list-style: none;
+	display: flex;
+	margin: 0;
+	padding: 0;
+}
+
+nav a{
+	color: white;
+	padding: 0 15px;
+	text-decoration: none;
+	 font-weight: bold;
+    transition: 0.3s; 
+}
+nav a:hover{
+	color:#4f46e5;
+}
+nav a:active{
+	color:#4f46e5;
+}
+header div{
+	display:flex;
+	align-items: center;
+	margin: 0 10px
+;
+}
+header .image1{
+	height: 25px;
+	widht: 25px;
+	padding: 0 20px;
+}
+header .image2{
+	height: 20px;
+	widht: 20px;
+}
+
+header .image3{
+	height: 20px;
+	widht: 20px;
+}
+ h4{
+	color: white;
+	font-family: bold;
+}
+
+
+/*pour les formulaire enregistrement des donne et modification */
+section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+form {
+    max-width: 100%;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 10px 8px 20px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+fieldset {
+	
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+ 
+    margin-bottom: 30px;
+
+}
+legend {
+    font-weight: bold;
+    color:orange;
+    font-size: 20px;
+    margin-bottom: 10px;
+    
+    font-weight: bold;
+    padding: 0 10px;
+     display: table;
+    margin: 0 auto;
+}
+
+form p {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #374151;
+}
+
+input[type="text"],input[type="Date"],
+input[type="password"],
+select {
+	
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    padding: 10px 50px;
+    background-color: #f9fafb; /* gris clair */
+
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+/* Boutons */
+input[type="submit"],
+input[type="reset"] {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: orange;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #4338ca;
+}
+
+input[type="reset"] {
+    background-color: #4f46e5;
+    color:white;
+    margin-left: 10px;
+}
+
+/* pour les tables*/
+
+th,td {
+	 padding: 5px;
+    font-size: 5px;
+}
+
+/*pour les tableau récuperation des données  */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+/*titre du tableau */
+caption {
+    padding: 10px;
+    font-weight: bold;
+    color:   orange;
+    font-size: 30px;
+	;
+}
+/*patier noir souligne qui est la partier debut  du tableau  */
+thead {
+    background:black;
+    color: white;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f3f4f6;
+}
+
+tbody tr:hover {
+    background-color: #e0e7ff;
+}
+
+/* =====================
+   LIENS ACTIONS
+===================== */
+td a {
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+td a:first-child {
+    background-color: #10b981;
+    color: white;
+}
+
+td a:last-child {
+    background-color: #ef4444;
+    color: white;
+}
+
+td a:hover {
+    opacity: 0.85;
+}
